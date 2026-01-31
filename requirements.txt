@@ -1,0 +1,8 @@
+# AI Security Scanner Requirements
+# No external dependencies required - uses only Python standard library
+# Python 3.7+ required
+
+# Optional for enhanced functionality:
+# pandas>=1.3.0  # For advanced data analysis
+# matplotlib>=3.5.0  # For visualization
+# click>=8.0.0  # For enhanced CLI

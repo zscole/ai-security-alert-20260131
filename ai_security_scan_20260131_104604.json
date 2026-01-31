@@ -1,0 +1,54 @@
+{
+  "scan_time": "2026-01-31T10:46:04.156181",
+  "high_risk_files": [
+    {
+      "file": "smartnic_docs.md",
+      "risks": {
+        "smartnic_tech": [
+          "smart.NIC|smartnic",
+          "network.interface.card",
+          "high.speed.networking"
+        ]
+      },
+      "risk_level": 1
+    },
+    {
+      "file": "training_setup.py",
+      "risks": {
+        "orchestration_software": [
+          "distributed.training.config",
+          "workload.orchestrator"
+        ],
+        "supercomputer_architecture": [
+          "AI.supercomputer"
+        ]
+      },
+      "risk_level": 2
+    },
+    {
+      "file": "tpu_config.yaml",
+      "risks": {
+        "tensor_processing": [
+          "TPU|tensor.processing.unit",
+          "processing.unit.specs"
+        ]
+      },
+      "risk_level": 1
+    }
+  ],
+  "risk_summary": {
+    "smartnic_tech": 1,
+    "orchestration_software": 1,
+    "supercomputer_architecture": 1,
+    "tensor_processing": 1
+  },
+  "recommendations": [
+    "\ud83d\udd12 Implement access controls for files containing AI infrastructure details",
+    "\ud83d\udcdd Review and classify all AI-related documentation",
+    "\ud83d\udc65 Conduct background checks for employees accessing AI trade secrets",
+    "\ud83d\udd0d Enable file access monitoring and audit trails",
+    "\ud83d\udce7 Implement data loss prevention (DLP) for email and cloud uploads",
+    "\u26a1 Extra protection needed for TPU/custom chip information",
+    "\ud83c\udfd7\ufe0f Secure distributed training and orchestration documentation"
+  ]
+}
